@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 声纹对比网站主题：深色渐变 + 文字 #000000（AGENTS.md） */
+/* 全局基础样式 */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: #000000;
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* 按钮：黑色，点击/悬停有颜色变化（AGENTS.md） */
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 rounded-lg font-medium transition-colors duration-200;
+    background-color: #000000;
+    color: #fff;
+  }
+  .btn-primary:hover {
+    background-color: #1a1a1a;
+  }
+  .btn-primary:active {
+    background-color: #333333;
+  }
+}
